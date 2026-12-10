@@ -1,0 +1,1 @@
+[{"id":"review","memory_mib":2048,"priority":10},{"id":"build","memory_mib":8192,"priority":5},{"id":"research","memory_mib":4096,"priority":1}]

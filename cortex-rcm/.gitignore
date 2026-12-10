@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+.venv/
+.env
+.env.*
+*.pem
+*.key
+*.pfx
+*.zip
+*.egg-info/
+build/
+dist/
+demo-output*/
+private/
+secrets/
+credentials/
